@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android 1 - Kotlin POO</string>
+    <string name="titulo_menu">Ejercicios de Kotlin POO (PDF 1)</string>
+    <string name="hint_dia">Número de día (1-7) para Ej. 8</string>
+    <string name="btn_ejecutar_todos">Ejecutar todos los ejercicios</string>
+    <string name="btn_ej1">Ejercicio 1: Clase Persona</string>
+    <string name="btn_ej2">Ejercicio 2: Clase Automóvil</string>
+    <string name="btn_ej3">Ejercicio 3: Herencia Animal</string>
+    <string name="btn_ej4">Ejercicio 4: Data class Libro</string>
+    <string name="btn_ej5">Ejercicio 5: Interfaz Reproducible</string>
+    <string name="btn_ej6">Ejercicio 6: Repositorio Genérico</string>
+    <string name="btn_ej7">Ejercicio 7: Múltiples Interfaces (Pato)</string>
+    <string name="btn_ej8">Ejercicio 8: Enum DiaSemana</string>
+    <string name="btn_ej9">Ejercicio 9: Enum Moneda</string>
+    <string name="btn_ej10">Ejercicio 10: Enum Nivel</string>
+    <string name="salida_inicial">Selecciona un ejercicio para ver su resultado aquí.</string>
+</resources>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface_bg"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="8dp"
+        android:text="@string/titulo_menu"
+        android:textColor="@color/primary_dark"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvSalida"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="@color/console_bg"
+        android:fontFamily="monospace"
+        android:padding="10dp"
+        android:scrollbars="vertical"
+        android:text="@string/salida_inicial"
+        android:textColor="@color/console_text"
+        android:textSize="13sp" />
+
+    <EditText
+        android:id="@+id/etDia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="@string/hint_dia"
+        android:importantForAutofill="no"
+        android:inputType="number"
+        android:text="3" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="6dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnTodos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ejecutar_todos" />
+
+            <Button
+                android:id="@+id/btnEj1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej1" />
+
+            <Button
+                android:id="@+id/btnEj2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej2" />
+
+            <Button
+                android:id="@+id/btnEj3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej3" />
+
+            <Button
+                android:id="@+id/btnEj4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej4" />
+
+            <Button
+                android:id="@+id/btnEj5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej5" />
+
+            <Button
+                android:id="@+id/btnEj6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej6" />
+
+            <Button
+                android:id="@+id/btnEj7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej7" />
+
+            <Button
+                android:id="@+id/btnEj8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej8" />
+
+            <Button
+                android:id="@+id/btnEj9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej9" />
+
+            <Button
+                android:id="@+id/btnEj10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_ej10" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
